@@ -6,7 +6,9 @@ Automatically update [oh-my-agent](https://github.com/first-fluke/oh-my-agent) s
 
 ## Usage
 
-Create `.github/workflows/update-oma.yml` in your repository:
+<!-- oma-docs:ignore-start -->
+Create `.github/workflows/update-oh-my-agent.yml` in your repository:
+<!-- oma-docs:ignore-end -->
 
 ```yaml
 name: Update oh-my-agent
@@ -24,7 +26,7 @@ jobs:
   update:
     runs-on: ubuntu-latest
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
 
       - uses: first-fluke/oma-update-action@v1
 ```
@@ -78,7 +80,7 @@ jobs:
     outputs:
       updated: ${{ steps.oma.outputs.updated }}
     steps:
-      - uses: actions/checkout@v4
+      - uses: actions/checkout@v7
       - uses: first-fluke/oma-update-action@v1
         id: oma
 
